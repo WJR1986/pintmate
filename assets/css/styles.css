@@ -1,0 +1,36 @@
+:root{
+  --pm-dark:#15110f;
+  --pm-gold:#f3b23c;
+  --pm-cream:#fff8ea;
+}
+body{
+  background:linear-gradient(180deg,#fff8ea 0%,#fff 45%);
+  min-height:100vh;
+}
+.navbar-brand span{color:var(--pm-gold)}
+.hero{
+  background:linear-gradient(135deg,#15110f,#3a2618);
+  color:white;
+  border-radius:1.5rem;
+  padding:3rem 2rem;
+}
+.badge-soft{
+  background:#fff3d6;
+  color:#6b4300;
+}
+.product-card{transition:.15s ease; cursor:pointer;}
+.product-card:hover{transform:translateY(-2px); box-shadow:0 .75rem 1.5rem rgba(0,0,0,.08)}
+.product-card.selected{outline:3px solid var(--pm-gold)}
+.code-box{
+  font-size:1.8rem;
+  letter-spacing:.08em;
+  font-weight:800;
+  background:#111;
+  color:#fff;
+  border-radius:1rem;
+  padding:1rem;
+  text-align:center;
+}
+.status-pill{font-weight:700;}
+.staff-panel{max-width:720px;margin:auto;}
+.table-wrap{overflow:auto;}
