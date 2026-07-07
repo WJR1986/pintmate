@@ -9,23 +9,50 @@
 </head>
 <body>
 <nav class="navbar navbar-expand-lg bg-white border-bottom">
-  <div class="container"><a class="navbar-brand fw-bold" href="index.html">Pint<span>Mate</span></a></div>
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">Pint<span>Mate</span></a>
+  </div>
 </nav>
+
 <main class="container py-4">
   <section class="hero mb-4">
-    <span class="badge badge-soft mb-3">Demo MVP</span>
+    <span class="badge badge-soft mb-3">Supabase MVP</span>
     <h1 class="display-5 fw-bold">Buy your mate a drink, without needing an app.</h1>
-    <p class="lead mb-4">Choose a venue, pay for a drink credit, send your friend a code, and staff redeem it at the bar.</p>
-    <a class="btn btn-warning btn-lg" href="pub.html?pub=red-lion">Try customer page</a>
+    <p class="lead mb-4">Choose a venue, create a demo voucher, send your friend a code, and staff redeem it at the bar.</p>
+    <a class="btn btn-warning btn-lg" href="pub.html?pub=demo-arms">Try customer page</a>
     <a class="btn btn-outline-light btn-lg ms-2" href="staff.html">Staff redeem</a>
   </section>
+
   <div class="row g-3">
-    <div class="col-md-4"><div class="card h-100"><div class="card-body"><h5>Customer</h5><p>Selects a drink and creates a voucher.</p></div></div></div>
-    <div class="col-md-4"><div class="card h-100"><div class="card-body"><h5>Recipient</h5><p>Receives a unique code to show at the bar.</p></div></div></div>
-    <div class="col-md-4"><div class="card h-100"><div class="card-body"><h5>Staff</h5><p>Enter the code and mark it as redeemed.</p></div></div></div>
+    <div class="col-md-4">
+      <div class="card h-100">
+        <div class="card-body">
+          <h5>Customer</h5>
+          <p>Selects a drink and creates a demo voucher using Supabase.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card h-100">
+        <div class="card-body">
+          <h5>Recipient</h5>
+          <p>Receives a unique code to show at the bar.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card h-100">
+        <div class="card-body">
+          <h5>Staff</h5>
+          <p>Log in, enter the code, and mark it as redeemed.</p>
+        </div>
+      </div>
+    </div>
   </div>
-  <div class="mt-4">
-    <a href="admin.html" class="btn btn-dark">Pub admin demo</a>
+
+  <div class="mt-4 d-flex gap-2 flex-wrap">
+    <a href="admin.html" class="btn btn-dark">Pub admin</a>
+    <a href="staff.html" class="btn btn-outline-dark">Staff redeem</a>
   </div>
 </main>
 </body>

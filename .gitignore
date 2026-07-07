@@ -1,0 +1,24 @@
+# Environment/secrets
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Node stuff, if you later use npm
+node_modules/
+dist/
+build/
+
+# Temporary files
+*.tmp
+*.bak
